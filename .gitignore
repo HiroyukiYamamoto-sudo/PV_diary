@@ -1,0 +1,10 @@
+# Virtual environments and cache
+.venv/
+venv/
+env/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
